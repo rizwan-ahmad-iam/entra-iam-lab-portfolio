@@ -1,37 +1,13 @@
-# Credentials, keys and local configuration
-.env
-.env.*
-*.pfx
-*.p12
-*.pem
-*.key
-*.cer
-*.crt
-*.der
-*.jks
-*.kdbx
-id_rsa*
-id_ed25519*
-*secret*
-*password*
-*token*
-
-# Raw evidence and exports
-**/Evidence-Private/
-**/evidence/unredacted*/
-**/raw*/
+# Private evidence and local lab configuration must never be committed
+Evidence-Private/
+**/raw/
+*.private.psd1
 *.csv
-*.har
 *.log
 *.zip
-*.png
-*.jpg
-*.jpeg
-*.webp
-*.gif
-!**/evidence/redacted/*.png
-
-# Local noise
-.DS_Store
-Thumbs.db
-desktop.ini
+*.pem
+*.pfx
+*.p12
+*.key
+.env*
+graph-live-*.json
