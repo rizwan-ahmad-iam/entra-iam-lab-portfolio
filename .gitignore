@@ -1,0 +1,37 @@
+# Credentials, keys and local configuration
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*.der
+*.jks
+*.kdbx
+id_rsa*
+id_ed25519*
+*secret*
+*password*
+*token*
+
+# Raw evidence and exports
+**/Evidence-Private/
+**/evidence/unredacted*/
+**/raw*/
+*.csv
+*.har
+*.log
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+!**/evidence/redacted/*.png
+
+# Local noise
+.DS_Store
+Thumbs.db
+desktop.ini
