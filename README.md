@@ -5,6 +5,8 @@
 **Rizwan Ahmad** · IAM | Microsoft Entra ID | Cloud Security Engineering  
 [GitHub](https://github.com/rizwan-ahmad-iam) · [LinkedIn](https://www.linkedin.com/in/rizwan-ahmad-iam/) · United Kingdom
 
+Background: user-access and IT support at Torcia Education System, including staff/student access support for examination and attendance systems.
+
 > A fictional-user identity lifecycle case study in an isolated Microsoft Entra ID Free lab. Every implemented result below is backed by native portal, audit-log or sign-in-log screenshots, with the limits stated beside the claim.
 
 **Target roles:** IAM Analyst · Identity Operations Analyst · Access Management Analyst · identity-bearing IT Support / Service Desk  
